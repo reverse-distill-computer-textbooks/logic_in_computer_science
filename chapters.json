@@ -1,0 +1,26 @@
+[
+  {
+    "title": "1. Propositional logic",
+    "file": "chapters/01-propositional.md"
+  },
+  {
+    "title": "2. Predicate logic",
+    "file": "chapters/02-predicate.md"
+  },
+  {
+    "title": "3. Verification by model checking",
+    "file": "chapters/03-model-checking.md"
+  },
+  {
+    "title": "4. Program verification",
+    "file": "chapters/04-program-verification.md"
+  },
+  {
+    "title": "5. Modal logics and agents",
+    "file": "chapters/05-modal-logics.md"
+  },
+  {
+    "title": "6. Binary decision diagrams",
+    "file": "chapters/06-bdds.md"
+  }
+]
